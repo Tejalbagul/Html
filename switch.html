@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="text-align: center; font-size: 20px;">
+    <h1>Check the Weather</h1>
+        Enter the Month<input type="number"id="num">
+        <br>
+    <button onclick="Weather()">Check</button>
+
+    <p id="res"></p>
+    <script>
+     function Weather(){
+
+         var Choice;
+            Choice =Number(document.getElementById("num").value);
+            switch(Choice)
+            {
+                case 11:document.getElementById("res").innerHTML=" Winter";
+                 break;
+
+                case 12:document.getElementById("res").innerHTML=" Winter";
+                 break;
+
+                case 1:document.getElementById("res").innerHTML=" Winter";
+                 break;
+
+                case 2:document.getElementById("res").innerHTML=" Winter";
+                 break;
+
+                 case 3:document.getElementById("res").innerHTML=" Summer";
+                 break;
+
+                case 4:document.getElementById("res").innerHTML=" Summer";
+                 break;
+
+                case 5:document.getElementById("res").innerHTML=" Summer";
+                 break;
+
+                case 6:document.getElementById("res").innerHTML=" Summer";
+                 break;
+
+                case 7:document.getElementById("res").innerHTML=" Rainy";
+                 break;
+
+                 case 8:document.getElementById("res").innerHTML=" Rainy";
+                 break;
+
+                 case 9:document.getElementById("res").innerHTML=" Rainy";
+                 break;
+
+                 case 10:document.getElementById("res").innerHTML=" Rainy";
+                 break;
+
+                 default:document.getElementById("res").innerHTML=" Enter the Valid Choice";
+                 
+
+            }
+
+     }    
+    </script>    
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="text-align: center; font-size: 20px;">
+    <h1>PERIMETER AND AREA OF CIRCLE</h1>
+        Enter the number<input type="number"id="num">
+        <br>
+    <button onclick="para()">Perimeter</button>
+    <button onclick="area()">Area</button>
+
+    <p id="res"></p>
+    <script>
+        function para()
+        {
+            var perimeter,pi=3.14,r;
+            
+        r=(document.getElementById("num").value);
+        perimeter=2*pi*r;
+
+     document.getElementById("res").innerHTML=" The Perimeter of number is :"+ perimeter;}
+function area()
+        {
+            var area,pi=3.14,r;
+            
+        r=(document.getElementById("num").value);
+        area=pi*r*r;
+      document.getElementById("res").innerHTML=" The Area of number is :"+ area;
+
+        }
+
+
+    </script>
+
+
+    
+</body>
+</html>

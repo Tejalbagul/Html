@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .part{
+            position: relative;
+            margin-left: 400px;
+        }
+        .child1{
+            width: 300px;
+            height: 300px;
+            position: absolute;
+            background-color: rebeccapurple;
+            z-index: 3;
+            top: 70px;
+            left: 50px;
+           
+        }
+        .child2{
+            width: 400px;
+            height: 400px;
+            position: absolute;
+            background-color: rgb(234, 135, 15);
+            z-index: 2;
+            top: 40px;
+            left: 30px;
+            
+        }
+        .child3{
+            width: 500px;
+            height: 500px;
+            position: absolute;
+            background-color: rgb(69, 15, 234);
+            z-index: 1;
+            top:5px;
+           left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="part">
+       <div class="child1"></div>
+       <div class="child2"></div>
+       <div class="child3"></div>
+    </div>
+</body>
+</html>

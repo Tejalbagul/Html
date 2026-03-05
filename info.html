@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Personal Info</title>
+</head>
+<body>
+
+<h2>Personal Info</h2>
+
+Name: <input type="text" id="name" placeholder=" eg. XYZ" ><br><br>
+City: <input type="text" id="city" placeholder=" eg. PUNE"><br><br>
+Mobile: <input type="text" id="mobile" placeholder=" eg. 9548312345"><br><br>
+
+<button onclick="showDetails()">Show Details</button>
+
+<p id="output"></p>
+
+<script>
+  function showDetails() {
+    var name = document.getElementById("name").value;
+    var city = document.getElementById("city").value;
+    var mobile = document.getElementById("mobile").value;
+
+    document.getElementById("output").innerHTML =
+      "Name: " + name + "<br>" +
+      "City: " + city + "<br>" +
+      "Mobile: " + mobile;
+
+  }
+</script>
+
+</body>
+</html>

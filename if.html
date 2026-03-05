@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="text-align: center; font-size: 20px;">
+    <h1>Condition of if statement</h1>
+        Enter the number<input type="number"id="num">
+        <br>
+    <button onclick="num()">Even</button>
+
+
+    <p id="res"></p>
+    <script>
+        function num()
+        {
+            var no;
+            no=(document.getElementById("num").value);
+
+            if(no%2==0)
+            {
+              document.getElementById("res").innerHTML=" The Even number is :"+ no;
+            }
+        }
+            
+    </script>
+</body>
+</html>
